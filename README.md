@@ -5,10 +5,12 @@ Eine reproduzierbare Python-Pipeline zur datengetriebenen Analyse und Visualisie
 ## Vorschau
 
 ### Gesamtübersicht Bonn (Ballungsräume & Dichte-Heatmap)
-![Gesamtübersicht der Ladeinfrastruktur-Ballungsräume in Bonn](Ladesäule_Bonn_2027.png)
+![Gesamtübersicht der Ladeinfrastruktur-Ballungsräume in Bonn](<img width="1891" height="1026" alt="Ladesäule_Bonn_2027" src="https://github.com/user-attachments/assets/65bb3fe7-d079-4e52-a9bc-dbabff39411e" />)
+
 
 ### Detailansicht Zentrum / Beuel (Cluster, Heatmap & Einzelstandorte)
-![Detailansicht Bonn Zentrum und Beuel mit DBSCAN-Clustern](Ladesäule_Bonn_Zentrale.png)
+![Detailansicht Bonn Zentrum und Beuel mit DBSCAN-Clustern](<img width="1916" height="1030" alt="Ladesäule_Bonn_Zentrale" src="https://github.com/user-attachments/assets/7e035d8e-1088-40b4-8d81-df16a3a41ed1" />)
+
 
 > **Aktuelle Kennzahlen (Beispiel-Lauf):** `633` Einträge im Stadtgebiet Bonn · `40` erkannte Cluster · DBSCAN-Parameter: `350 m` Radius / mind. `4` Ladepunkte[cite: 1, 2]
 
