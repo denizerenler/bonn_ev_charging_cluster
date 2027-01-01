@@ -5,12 +5,12 @@ Eine reproduzierbare Python-Pipeline zur datengetriebenen Analyse und Visualisie
 ## Vorschau
 
 ### Gesamtübersicht Bonn (Ballungsräume & Dichte-Heatmap)
-![Gesamtübersicht der Ladeinfrastruktur-Ballungsräume in Bonn](outputs/Ladesäule_Bonn_2027.jpg)
+![Gesamtübersicht der Ladeinfrastruktur-Ballungsräume in Bonn](outputs/Ladesäule_Bonn_2027.png)
 
 ### Detailansicht Zentrum / Beuel (Cluster, Heatmap & Einzelstandorte)
-![Detailansicht Bonn Zentrum und Beuel mit DBSCAN-Clustern](outputs/Ladesäule_Bonn_Zentrale.jpg)
+![Detailansicht Bonn Zentrum und Beuel mit DBSCAN-Clustern](outputs/Ladesäule_Bonn_Zentrale.png)
 
-> **Aktuelle Kennzahlen (Beispiel-Lauf):** `633` Einträge im Stadtgebiet Bonn · `40` erkannte Cluster · DBSCAN-Parameter: `350 m` Radius / mind. `4` Ladepunkte[cite: 1, 2]
+> **Aktuelle Kennzahlen (Beispiel-Lauf):** `633` Einträge im Stadtgebiet Bonn · `40` erkannte Cluster · DBSCAN-Parameter: `350 m` Radius / mind. `4` Ladepunkte
 
 ## Funktionen
 
@@ -26,13 +26,13 @@ Eine reproduzierbare Python-Pipeline zur datengetriebenen Analyse und Visualisie
 ## Projektstruktur
 
 ```text
-E-Mobility/
+bonn_ev_charging_cluster/
 ├── E_Mobility_Map.py                # Hauptskript (Import, Clustering, HTML-Export)
-├── requirements.txt                 # Python-Abhängigkeiten
-├── docs/
-│   ├── Ladesäule_Bonn_2027.jpg      # Gesamtübersicht
-│   └── Ladesäule_Bonn_Zentrale.jpg  # Detailansicht Zentrum / Beuel
+├── README.md                        # Projektdokumentation
 ├── data/
-│   └── raw/                         # BNetzA-Stammregister (nicht im Repo enthalten)
+│   └── raw/
+│       └── Ladesaeulenregister.csv  # BNetzA-Stammregister
 └── outputs/
-    └── bonn_ballungsraeume.html     # Generierte Karte
+    ├── bonn_ballungsraeume.html     # Generierte interaktive Karte
+    ├── Ladesäule_Bonn_2027.png      # Gesamtübersicht
+    └── Ladesäule_Bonn_Zentrale.png  # Detailansicht Zentrum / Beuel
