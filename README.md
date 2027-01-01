@@ -10,6 +10,12 @@ Eine reproduzierbare Python-Pipeline zur datengetriebenen Analyse und Visualisie
 ### Detailansicht Zentrum / Beuel (Cluster, Heatmap & Einzelstandorte)
 ![Detailansicht Bonn Zentrum und Beuel mit DBSCAN-Clustern](outputs/Ladesäule_Bonn_Zentrale.png)
 
+### Kartenlegende
+
+* **Rote / orangefarbene Kreise mit Zahl (z. B. `112 LP`):** Mit **DBSCAN** erkannte Ballungsräume (Cluster) innerhalb eines `350 m`-Radius – die Zahl gibt die Summe der Ladepunkte (LP) im Cluster an.
+* **Kleine runde Marker (grün / gelb / orange):** Einzelne Ladesäulen-Gruppen aus dem `MarkerCluster` – je höher die Anzahl der nahegelegenen Einträge, desto wärmer die Farbe.
+* **Heatmap (blau → gelb → rot):** Gewichtete räumliche Dichte der Ladeinfrastruktur; rote Bereiche markieren die stärkste Konzentration (z. B. Bonn Zentrum / Nordstadt, Beuel, Bundesviertel). 
+
 > **Aktuelle Kennzahlen (Beispiel-Lauf):** `633` Einträge im Stadtgebiet Bonn · `40` erkannte Cluster · DBSCAN-Parameter: `350 m` Radius / mind. `4` Ladepunkte
 
 ## Funktionen
